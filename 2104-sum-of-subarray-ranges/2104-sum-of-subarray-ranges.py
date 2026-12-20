@@ -1,0 +1,16 @@
+class Solution(object):
+    def subArrayRanges(self, nums):
+         total = 0
+         n = len(nums)
+
+         for i in range(n):
+             mini = maxi = nums[i]
+
+             for j in range(i, n):
+                 mini = min(mini, nums[j])
+                 maxi = max(maxi, nums[j])
+
+                 total += maxi - mini
+
+         return total
+        
