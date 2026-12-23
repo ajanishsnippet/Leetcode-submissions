@@ -18,8 +18,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2262-total-appeal-of-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2262-total-appeal-of-a-string) |
+## Hash Table
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
