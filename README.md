@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2262-total-appeal-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -49,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
