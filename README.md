@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0485-max-consecutive-ones](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/0485-max-consecutive-ones) |
 | [2104-sum-of-subarray-ranges](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
