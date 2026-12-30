@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0485-max-consecutive-ones](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/0485-max-consecutive-ones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2262-total-appeal-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3894-traffic-signal-color) |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
@@ -60,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ajanishsnippet/Leetcode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
